@@ -1,0 +1,613 @@
+{
+ "_note": "Service area -> provinces/cities considered inside it. Cities seeded from input_example.parquet plus geography knowledge; extend as needed. Used only for conservative not_in_city_boundary checks.",
+ "areas": {
+  "AMBON": {
+   "provinces": [
+    "Maluku"
+   ],
+   "cities": [
+    "Kota Ambon"
+   ]
+  },
+  "BALI": {
+   "provinces": [
+    "Bali"
+   ],
+   "cities": [
+    "Badung",
+    "Buleleng",
+    "Gianyar",
+    "Kota Denpasar",
+    "Tabanan"
+   ]
+  },
+  "BALIKPAPAN": {
+   "provinces": [
+    "Kalimantan Timur"
+   ],
+   "cities": [
+    "Kota Balikpapan"
+   ]
+  },
+  "BANDA ACEH": {
+   "provinces": [
+    "Aceh"
+   ],
+   "cities": [
+    "Kota Banda Aceh"
+   ]
+  },
+  "BANDAR LAMPUNG": {
+   "provinces": [
+    "Lampung"
+   ],
+   "cities": [
+    "Kota Bandar Lampung",
+    "Pesawaran"
+   ]
+  },
+  "BANDUNG": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Bandung",
+    "Bandung Barat",
+    "Kota Bandung",
+    "Kota Cimahi",
+    "Sumedang"
+   ]
+  },
+  "BANJARMASIN": {
+   "provinces": [
+    "Kalimantan Selatan"
+   ],
+   "cities": [
+    "Banjar",
+    "Kota Banjar Baru",
+    "Kota Banjarmasin"
+   ]
+  },
+  "BANYUWANGI": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Banyuwangi"
+   ]
+  },
+  "BATAM": {
+   "provinces": [
+    "Kepulauan Riau"
+   ],
+   "cities": [
+    "Kota Batam"
+   ]
+  },
+  "BELITUNG": {
+   "provinces": [
+    "Kepulauan Bangka Belitung"
+   ],
+   "cities": [
+    "Belitung"
+   ]
+  },
+  "BOJONEGORO": {
+   "provinces": [
+    "Jawa Timur",
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Tuban"
+   ]
+  },
+  "BUKIT TINGGI": {
+   "provinces": [
+    "Sumatera Barat"
+   ],
+   "cities": [
+    "Kota Bukittinggi"
+   ]
+  },
+  "CILACAP": {
+   "provinces": [
+    "Jawa Tengah",
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Cilacap"
+   ]
+  },
+  "CIREBON": {
+   "provinces": [
+    "Jawa Barat",
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Cirebon",
+    "Indramayu",
+    "Kota Cirebon",
+    "Majalengka"
+   ]
+  },
+  "GARUT": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Garut"
+   ]
+  },
+  "GORONTALO": {
+   "provinces": [
+    "Gorontalo"
+   ],
+   "cities": [
+    "Kota Gorontalo"
+   ]
+  },
+  "JABODETABEK": {
+   "provinces": [
+    "DKI Jakarta",
+    "Banten",
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Bekasi",
+    "Bogor",
+    "Kepulauan Seribu",
+    "Kota Bekasi",
+    "Kota Bogor",
+    "Kota Depok",
+    "Kota Jakarta Barat",
+    "Kota Jakarta Pusat",
+    "Kota Jakarta Selatan",
+    "Kota Jakarta Timur",
+    "Kota Jakarta Utara",
+    "Kota Tangerang",
+    "Kota Tangerang Selatan",
+    "Tangerang"
+   ]
+  },
+  "JAMBI": {
+   "provinces": [
+    "Jambi"
+   ],
+   "cities": [
+    "Kota Jambi"
+   ]
+  },
+  "JAYAPURA": {
+   "provinces": [
+    "Papua"
+   ],
+   "cities": [
+    "Kota Jayapura"
+   ]
+  },
+  "JEMBER": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Bondowoso"
+   ]
+  },
+  "JOMBANG": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Jombang"
+   ]
+  },
+  "KARAWANG": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Karawang"
+   ]
+  },
+  "KEBUMEN": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Purworejo"
+   ]
+  },
+  "KEDIRI": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Blitar",
+    "Kota Blitar",
+    "Kota Kediri",
+    "Tulungagung"
+   ]
+  },
+  "KENDARI": {
+   "provinces": [
+    "Sulawesi Tenggara"
+   ],
+   "cities": [
+    "Kota Kendari"
+   ]
+  },
+  "KETAPANG": {
+   "provinces": [
+    "Kalimantan Barat"
+   ],
+   "cities": [
+    "Ketapang"
+   ]
+  },
+  "KUDUS": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Jepara"
+   ]
+  },
+  "LANGSA": {
+   "provinces": [
+    "Aceh"
+   ],
+   "cities": [
+    "Kota Langsa"
+   ]
+  },
+  "LUBUK LINGGAU": {
+   "provinces": [
+    "Sumatera Selatan",
+    "Bengkulu"
+   ],
+   "cities": [
+    "Kota Lubuklinggau"
+   ]
+  },
+  "MADIUN": {
+   "provinces": [
+    "Jawa Timur",
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Kota Madiun",
+    "Magetan"
+   ]
+  },
+  "MADURA": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Bangkalan",
+    "Pamekasan"
+   ]
+  },
+  "MAGELANG": {
+   "provinces": [
+    "Jawa Tengah",
+    "DI Yogyakarta"
+   ],
+   "cities": [
+    "Kota Magelang",
+    "Magelang",
+    "Wonosobo"
+   ]
+  },
+  "MAKASSAR": {
+   "provinces": [
+    "Sulawesi Selatan",
+    "Sulawesi Barat"
+   ],
+   "cities": [
+    "Gowa",
+    "Kota Makassar"
+   ]
+  },
+  "MALANG": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Kota Batu",
+    "Kota Malang",
+    "Malang"
+   ]
+  },
+  "MANADO": {
+   "provinces": [
+    "Sulawesi Utara"
+   ],
+   "cities": [
+    "Kota Manado"
+   ]
+  },
+  "MATARAM": {
+   "provinces": [
+    "Nusa Tenggara Barat"
+   ],
+   "cities": [
+    "Kota Mataram",
+    "Lombok Barat",
+    "Lombok Tengah",
+    "Lombok Utara"
+   ]
+  },
+  "MEDAN": {
+   "provinces": [
+    "Sumatera Utara"
+   ],
+   "cities": [
+    "Deli Serdang",
+    "Kota Binjai",
+    "Kota Medan",
+    "Langkat"
+   ]
+  },
+  "MERAUKE": {
+   "provinces": [
+    "Papua",
+    "Papua Selatan"
+   ],
+   "cities": [
+    "Merauke"
+   ]
+  },
+  "METRO": {
+   "provinces": [
+    "Lampung"
+   ],
+   "cities": [
+    "Kota Metro"
+   ]
+  },
+  "PADANG": {
+   "provinces": [
+    "Sumatera Barat"
+   ],
+   "cities": [
+    "Kota Padang",
+    "Kota Pariaman"
+   ]
+  },
+  "PALANGKARAYA": {
+   "provinces": [
+    "Kalimantan Tengah"
+   ],
+   "cities": [
+    "Kota Palangka Raya"
+   ]
+  },
+  "PALEMBANG": {
+   "provinces": [
+    "Sumatera Selatan"
+   ],
+   "cities": [
+    "Kota Palembang"
+   ]
+  },
+  "PALU": {
+   "provinces": [
+    "Sulawesi Tengah"
+   ],
+   "cities": [
+    "Kota Palu"
+   ]
+  },
+  "PANGKAL PINANG": {
+   "provinces": [
+    "Kepulauan Bangka Belitung"
+   ],
+   "cities": [
+    "Kota Pangkal Pinang"
+   ]
+  },
+  "PASURUAN": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Kota Pasuruan",
+    "Pasuruan"
+   ]
+  },
+  "PEKALONGAN": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Batang",
+    "Kota Pekalongan",
+    "Pekalongan",
+    "Pemalang"
+   ]
+  },
+  "PEKANBARU": {
+   "provinces": [
+    "Riau"
+   ],
+   "cities": [
+    "Kampar",
+    "Kota Pekanbaru"
+   ]
+  },
+  "PEMATANGSIANTAR": {
+   "provinces": [
+    "Sumatera Utara"
+   ],
+   "cities": [
+    "Kota Pematang Siantar"
+   ]
+  },
+  "PONTIANAK": {
+   "provinces": [
+    "Kalimantan Barat"
+   ],
+   "cities": [
+    "Kota Pontianak"
+   ]
+  },
+  "PROBOLINGGO": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Kota Probolinggo"
+   ]
+  },
+  "PURWAKARTA": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Purwakarta"
+   ]
+  },
+  "PURWOKERTO": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Banyumas",
+    "Purbalingga"
+   ]
+  },
+  "SAMARINDA": {
+   "provinces": [
+    "Kalimantan Timur"
+   ],
+   "cities": [
+    "Kota Samarinda"
+   ]
+  },
+  "SEMARANG": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Kota Salatiga",
+    "Kota Semarang"
+   ]
+  },
+  "SERANG": {
+   "provinces": [
+    "Banten"
+   ],
+   "cities": [
+    "Kota Cilegon",
+    "Kota Serang",
+    "Lebak",
+    "Serang"
+   ]
+  },
+  "SOLO": {
+   "provinces": [
+    "Jawa Tengah",
+    "Jawa Timur",
+    "DI Yogyakarta"
+   ],
+   "cities": [
+    "Boyolali",
+    "Karanganyar",
+    "Klaten",
+    "Kota Surakarta",
+    "Sragen",
+    "Sukoharjo",
+    "Wonogiri"
+   ]
+  },
+  "SORONG": {
+   "provinces": [
+    "Papua Barat",
+    "Papua Barat Daya"
+   ],
+   "cities": [
+    "Kota Sorong"
+   ]
+  },
+  "SUKABUMI": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Cianjur",
+    "Kota Sukabumi",
+    "Sukabumi"
+   ]
+  },
+  "SUMEDANG": {
+   "provinces": [
+    "Jawa Barat"
+   ],
+   "cities": [
+    "Sumedang"
+   ]
+  },
+  "SURABAYA": {
+   "provinces": [
+    "Jawa Timur"
+   ],
+   "cities": [
+    "Gresik",
+    "Kota Surabaya",
+    "Sidoarjo"
+   ]
+  },
+  "TANJUNG PINANG": {
+   "provinces": [
+    "Kepulauan Riau"
+   ],
+   "cities": [
+    "Kota Tanjung Pinang"
+   ]
+  },
+  "TARAKAN": {
+   "provinces": [
+    "Kalimantan Utara"
+   ],
+   "cities": [
+    "Kota Tarakan"
+   ]
+  },
+  "TASIKMALAYA": {
+   "provinces": [
+    "Jawa Barat",
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Ciamis",
+    "Kota Banjar",
+    "Kota Tasikmalaya",
+    "Tasikmalaya"
+   ]
+  },
+  "TEGAL": {
+   "provinces": [
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Brebes",
+    "Kota Tegal",
+    "Tegal"
+   ]
+  },
+  "YOGYAKARTA": {
+   "provinces": [
+    "DI Yogyakarta",
+    "Jawa Tengah"
+   ],
+   "cities": [
+    "Bantul",
+    "Gunung Kidul",
+    "Kota Yogyakarta",
+    "Kulon Progo",
+    "Sleman"
+   ]
+  }
+ }
+}
